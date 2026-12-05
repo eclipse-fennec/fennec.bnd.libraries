@@ -35,13 +35,13 @@ The bundled dependency versions (defined in the library's `bnd.bnd`) are:
 
 | Dependency | Version |
 |---|---|
-| JUnit Jupiter | 5.14.2 |
-| JUnit Platform | 1.14.2 |
-| OSGi-Test | 1.3.0 |
-| Mockito | 5.21.0 |
+| JUnit Jupiter | 5.14.5 |
+| JUnit Platform | 1.14.5 |
+| OSGi-Test | 1.4.0 |
+| Mockito | 5.25.0 |
 | AssertJ | 3.27.7 |
-| Byte Buddy | 1.18.4 |
-| Objenesis | 3.5 |
+| Byte Buddy | 1.18.17 |
+| Objenesis | 3.6 |
 
 ## Gradle: enabling JUnit 5 on non-fennec workspaces
 

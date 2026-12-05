@@ -16,7 +16,7 @@ Requires **bnd 7.1 or newer**.
 ## What it configures
 
 - Registers a read-only **“Jacoco Dependencies”** Maven repository providing the
-  JaCoCo artifacts. The version defaults to `jacoco.version = 0.8.14`; override
+  JaCoCo artifacts. The version defaults to `jacoco.version = 0.8.16`; override
   it in `cnf/build.bnd` if you need a different release.
 - Sets `jacoco: true`, the flag the workspace build and the
   [`enableOSGi-Test`](enableosgi-test.md) library check to decide whether to

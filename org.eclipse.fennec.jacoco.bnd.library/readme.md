@@ -28,7 +28,7 @@ Bnd. It requires **bnd 7.1 or newer**.
 The library:
 
 * registers a read-only *Jacoco Dependencies* Maven repository that provides
-  the JaCoCo artifacts (`jacoco.version` currently defaults to `0.8.14`),
+  the JaCoCo artifacts (`jacoco.version` currently defaults to `0.8.16`),
 * sets the `jacoco: true` flag so the workspace build wires the JaCoCo agent
   into test execution.
 
