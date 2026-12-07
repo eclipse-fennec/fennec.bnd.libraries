@@ -19,7 +19,7 @@ Fennec Bnd Libraries provides Bndtools library definitions for the Eclipse Fenne
 ./gradlew clean release
 ```
 
-The build uses Gradle with the `biz.aQute.bnd.workspace` plugin (v7.2.1). Java 17 is the target version; CI uses Java 21.
+The build uses Gradle with the `biz.aQute.bnd.workspace` plugin (v7.2.3). Java 17 is the target version; CI uses Java 21.
 
 ## Architecture
 
