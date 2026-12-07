@@ -1,8 +1,11 @@
 # Set projects group id
 -groupid: org.eclipse.fennec.bnd
 
-# Set projects current version
-base-version: 0.0.10
+# Set projects current version.
+# Bump after every release: 0.0.10 was released from `main` on 2026-07-14, so leaving
+# this at 0.0.10 made the snapshot line publish 0.0.10-SNAPSHOT -- different content
+# under a version number that was already taken by the release.
+base-version: 0.0.11
 
 # Set projects Github organisation and repository name
 github-orga: eclipse-fennec
