@@ -36,5 +36,12 @@ org.apiguardian:apiguardian-api:1.1.2
 org.objenesis:objenesis:${objenesis.version}
 biz.aQute.bnd:biz.aQute.tester.junit-platform:${bndversion}
 
-# Bring the OSGi test project library and template with this dependency
-org.eclipse.fennec.bnd:org.eclipse.fennec.osgitest.project.bnd.library:${Bundle-Version}
+# Bring the OSGi test project library and template with this dependency.
+# This is a Maven coordinate, so it must use the Maven version (mvn-base-version:
+# 0.0.11, or 0.0.11-SNAPSHOT on the snapshot line) and NOT Bundle-Version. A snapshot
+# build stamps the OSGi qualifier into Bundle-Version (see -snapshot in
+# cnf/releng/snapshot.bnd), which produced 0.0.11.<timestamp>-SNAPSHOT here: a
+# coordinate that is never published, so every consumer of the snapshot line failed
+# with "No metadata for revision ...". A release build happened to come out right,
+# which is why only the snapshot line was broken.
+org.eclipse.fennec.bnd:org.eclipse.fennec.osgitest.project.bnd.library:${mvn-base-version}
